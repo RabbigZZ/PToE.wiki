@@ -1,8 +1,8 @@
 Welcome to PToE wiki!
 
-PToE is a workshop mod for the game [Barotrauma](https://github.com/FakeFishGames/Barotrauma), with workshop ID [3157190485](https://steamcommunity.com/sharedfiles/filedetails/?id=3157190485).
+PToE is a workshop mod for the game [Barotrauma](https://github.com/FakeFishGames/Barotrauma), with steam workshop ID [3157190485](https://steamcommunity.com/sharedfiles/filedetails/?id=3157190485).
 
-The current version is **16.4**, released on **May 4, 2024**.
+The current version is **18.1**, released on **Aug 9, 2024**.
 
 Browse:
 
